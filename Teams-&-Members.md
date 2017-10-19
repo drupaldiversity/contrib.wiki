@@ -3,6 +3,9 @@ This page captures the information of who is working on the project, and the rol
 Please add yourself if you'd like to work with us!
 
 ## Mentorship Project Team
+* sparklingrobots (organizer/facilitator)
+* mdrummond (organizer/facilitator)
+* Add yourself! 
 
 ## Back End Team
 * alannaburke 
@@ -15,9 +18,18 @@ Please add yourself if you'd like to work with us!
 * zenlan (PM)
 * alexdmccabe
 * sparklingrobots (PM)
+* Add yourself!
 
 ## Front End Team
+* Tori (PM)
+* kefletcher (PM)
+* cboyden
+* laurarocks 
+* mdrummond
+* sacarney
+* Add yourself!
 
 ## Miscellaneous
 Some folks don't have time to join a team but can offer specific help/knowledge. 
 * Catch offers help with core questions
+* Add yourself! 
