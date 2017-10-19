@@ -32,4 +32,5 @@ Please add yourself if you'd like to work with us!
 ## Miscellaneous
 Some folks don't have time to join a team but can offer specific help/knowledge. 
 * Catch offers help with core questions
+* NickWilde (NickWilde1990): anything, especially interested in talking architecture/best practice for the theme
 * Add yourself! 
