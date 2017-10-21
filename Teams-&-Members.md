@@ -5,6 +5,9 @@ Please add yourself if you'd like to work with us!
 ## Mentorship Project Team
 * sparklingrobots (organizer/facilitator)
 * mdrummond (organizer/facilitator)
+* NickWilde (potential mentor)
+    - Skillset: fullstack including moderate dev ops (bash, composer, servers) excluding design
+    - Availability: varies
 * Add yourself! 
 
 ## Back End Team
