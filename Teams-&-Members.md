@@ -21,6 +21,7 @@ Please add yourself if you'd like to work with us!
 * zenlan (PM)
 * alexdmccabe
 * sparklingrobots (PM)
+* Caralin
 * Add yourself!
 
 ## Front End Team
