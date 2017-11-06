@@ -11,6 +11,7 @@ Please add yourself if you'd like to work with us!
 * Add yourself! 
 
 ## Back End Team
+Weekly meetings at 10 am PST on Tuesday. [This link ](https://www.worldtimebuddy.com/event?lid=8,2643743,5,22&h=8&sts=25167360&sln=10-11&a=preview) shows the time in other time zones. 
 * alannaburke 
 * mdrummond
 * angelam 
@@ -25,6 +26,7 @@ Please add yourself if you'd like to work with us!
 * Add yourself!
 
 ## Front End Team
+Weekly meetings at 11 am PST on Thursdays. [This link](https://www.worldtimebuddy.com/event?lid=8,2643743,5,22&h=8&sts=25170240&sln=11-12&a=preview) shows the time in other time zones. 
 * Tori (PM)
 * kefletcher (PM)
 * cboyden
