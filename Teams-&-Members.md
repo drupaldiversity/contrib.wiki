@@ -23,6 +23,7 @@ Weekly meetings at 10 am PST on Tuesday. [This link ](https://www.worldtimebuddy
 * alexdmccabe
 * sparklingrobots (PM)
 * Caralin
+* dawehner (mentoring/reviewing)
 * Add yourself!
 
 ## Front End Team
