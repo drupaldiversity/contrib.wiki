@@ -35,7 +35,7 @@ Weekly meetings at 11 am PST on Thursdays. [This link](https://www.worldtimebudd
 * mdrummond
 * sacarney (layout framework lead)
 * kclarkson
-* alex (queen of views)
+* alex (queen of views/documentation lead)
 * Add yourself!
 
 ## Miscellaneous
