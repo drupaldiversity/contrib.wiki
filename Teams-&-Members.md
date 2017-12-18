@@ -1,5 +1,7 @@
 This page captures the information of who is working on the project, and the roles they have offered to take on. Names here match Drupal Slack names whenever possible. 
 
+## [Full meeting schedule here](https://calendar.google.com/calendar/embed?src=acreative.io_0917r07ben68pqct80uj9qoah0%40group.calendar.google.com)
+
 Please add yourself if you'd like to work with us!
 
 ## Mentorship Project Team
