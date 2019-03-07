@@ -1,1 +1,1 @@
-Welcome to the contrib wiki!
+All work on this project has moved to https://www.drupal.org/project/ddi_contrib.
